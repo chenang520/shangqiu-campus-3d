@@ -2,6 +2,29 @@
 
 一个单文件、可离线运行的 3D 数字孪生校园网页：双击 `index.html` 即可在浏览器中打开，无需安装任何依赖，也无需联网加载外部库（全部脚本、模型数据与实景贴图已内嵌在文件内）。
 
+## 界面预览
+
+### 鸟瞰全景
+![鸟瞰全景](screenshots/01-bird-view.jpg)
+
+### 四季校园
+
+| 春 | 夏 |
+|:---:|:---:|
+| ![春](screenshots/02-spring.jpg) | ![夏](screenshots/03-summer.jpg) |
+| **秋** | **冬 · 雪景** |
+| ![秋](screenshots/04-autumn.jpg) | ![冬 · 雪景](screenshots/05-winter-snow.jpg) |
+
+## 视频演示
+
+> 点击封面即可播放（仓库内为 720p 网页压缩版，时长约 30 秒）
+
+### 商丘学院 · 灯火映雪
+[![商丘学院·灯火映雪](screenshots/poster-lights.jpg)](videos/snow-night-lights.mp4)
+
+### 商丘学院 · 雪夜漫游
+[![商丘学院·雪夜漫游](screenshots/poster-tour.jpg)](videos/snow-night-tour.mp4)
+
 ## 功能亮点
 
 - **3D 校园漫游**：Three.js / WebGL 渲染的校园三维场景，支持自由旋转、缩放、平移浏览
@@ -25,6 +48,16 @@
 
 1. 下载本仓库的 `index.html`
 2. 用 Chrome / Edge 等现代浏览器双击打开即可（建议使用独立显卡或较新的电脑，以获得流畅的 3D 体验）
+
+### 仓库结构
+
+```
+.
+├── index.html          # 3D 数字孪生校园网页（单文件，可直接双击打开）
+├── screenshots/        # 界面截图与视频封面
+├── videos/             # 演示视频（720p 网页压缩版，点击 README 中的封面播放）
+└── README.md
+```
 
 ## 说明
 
