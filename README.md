@@ -17,7 +17,9 @@
 
 直接打开 GitHub Pages 地址：
 
-> https://`<你的用户名>`.github.io/shangqiu-campus-3d/
+> **https://chenang520.github.io/shangqiu-campus-3d/**
+
+仓库主页：https://github.com/chenang520/shangqiu-campus-3d
 
 ### 方式二：本地打开
 
